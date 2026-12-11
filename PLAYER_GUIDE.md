@@ -3,8 +3,8 @@
 ## Start at the Central Bank
 
 1. Run `/ubs account open`. Open `/ubs account list` and select the new checking account. Keep its account ID for transfers.
-2. Visit an ATM. Choose the account, follow the PIN prompts and open the cash deposit screen. Check the amount before confirming.
-3. Return to History to find the deposit. Use `/ubs balance` to check your primary balance. For another bank's products, visit its teller.
+2. For a first deposit, visit the teller and choose **Cash → Deposit exact**. To use the freestanding or in-wall ATM, get a debit card for this account first. The old ATM lets you select an account with an empty hand. [See the three ATM models](docs/wiki/ATM-Flow.md).
+3. Check the deposit in **Recent transactions** on the modern machines or **Mini Statement** on the old ATM. Use `/ubs balance` to check your primary balance. For another bank's products, visit its teller.
 
 ## Choose your next task
 

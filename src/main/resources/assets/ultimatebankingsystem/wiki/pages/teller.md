@@ -1,6 +1,8 @@
 # Use a bank teller
 
-Start with Summary. Confirm the bank, selected account and amount of carried cash. The teller's last result tells you whether a transaction settled.
+The teller opens at the **Cash** counter. Select a service on the left. Open **Summary** to check the bank, selected account and carried cash. The teller's last result tells you whether a transaction settled.
+
+![Cash counter with service rail, Withdraw, Deposit exact and Deposit all](screenshot:ultimatebankingsystem:89?width=1326&height=674)
 
 | Service | What to check before confirming |
 | --- | --- |

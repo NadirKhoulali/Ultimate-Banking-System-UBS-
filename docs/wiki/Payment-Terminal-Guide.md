@@ -4,13 +4,15 @@
 
 Check the displayed price and pay using an eligible card or the offered account method. Wait for the approval or denial before repeating the interaction. At a cashier-linked terminal, manage checkout and the settlement account through the shop's controls.
 
+![Fixed terminal approved payment](images/guide-24.png)
+
 ## Handheld terminal
 
 Shift-right-click the handheld terminal to set its label, amount and receiver. Save, check the amount and use it on the target player to attempt the charge. The handheld model handles payments. Use a fixed terminal for redstone feedback.
 
-[How cards are funded](Debit-and-Credit-Cards.md) · [Shop checkout](Retail-Shop-System.md).
+![Handheld payment terminal settings showing the merchant account, price and save button](images/guide-92.png)
 
-![Fixed terminal approved payment](images/guide-24.png)
+[How cards are funded](Debit-and-Credit-Cards.md) · [Shop checkout](Retail-Shop-System.md).
 
 ## Payment Source Rules
 

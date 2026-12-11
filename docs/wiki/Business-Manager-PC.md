@@ -1,6 +1,8 @@
 # Use the Business Manager PC
 
-Use the Business Manager PC and sign in. Open an installed app from the desktop or Start menu. Check the name in the app header before changing a bank or shop.
+Use the block named **PC** and sign in. Its desktop has a Start menu and a taskbar. Open an installed app from the desktop or Start menu. Check the name in the app header before changing a bank or shop.
+
+![PC desktop with app shortcuts and the Start menu button on the taskbar](images/guide-87.png)
 
 | What you want to do | App |
 | --- | --- |
@@ -15,3 +17,10 @@ Drag a title bar to move a window. Maximize it for wide tables, and use the task
 
 
 [Files and utilities](PC-Files-and-Utilities.md).
+
+
+## Recognize the Legacy PC
+
+The separate **Legacy PC** block opens UBS Commerce Desktop. On first use it asks you to create a password. If you are looking for the Start menu and the apps shown above, open the block named **PC**.
+
+![Legacy PC first-use password screen](images/guide-88.png)
