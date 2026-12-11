@@ -1,6 +1,6 @@
 # Money straps and stacks
 
-> Turn 100 matching bills into one compact, placeable money-stack item.
+Use a strap when storing a quantity of the same bill. Inspect its face value and count before placing the stack or loading a briefcase.
 
 ## Bundle bills
 

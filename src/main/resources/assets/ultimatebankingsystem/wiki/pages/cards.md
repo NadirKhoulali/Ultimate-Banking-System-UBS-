@@ -1,17 +1,18 @@
-# Cards and phone
+# Debit cards and credit card bills
 
-> Bank cards, mobile access and contactless payment.
+| Card you present | What happens when the purchase succeeds |
+| --- | --- |
+| Debit | The payment comes out of the linked deposit account. |
+| Credit | The purchase uses the card's available credit. The balance appears on the credit line. |
 
-## Cards and terminals
+## Get a card
 
-Use a card linked to an account at supported payment terminals, or pay from the eligible primary account when the terminal offers that route. A failed or denied payment does not settle the purchase.
+A teller can issue a debit card for an eligible account product. To apply for a standalone credit product, use `/ubs card apply <bank> <product>` with a bank and product from the command suggestions. You can have a credit line at a bank where you have no checking account.
 
-Bank tellers and account settings handle card-related access; keep cards and PINs private.
+## Read and pay the bill
 
-## Smartphone
+Hold the credit card to identify the line and run `/ubs card statement`. Available credit is what you can still spend. Outstanding is what you owe now. Statement due is the billed amount. Use `/ubs card statement YYYY-MM` for a closed month.
 
-Right-click the UBS smartphone or use its configured keybind to open it. Phone apps include account views, messages, notes, contacts and supported payments.
+The billing month follows the world's banking zone. A closed statement records the opening balance, purchases, payments and closing balance. If you have several credit lines, run /ubs card lines to identify the right one. Use /ubs card line <id> statement to inspect it directly.
 
-![UBS smartphone](screenshot:ultimatebankingsystem:26?width=523&height=1123)
-
-Phone and bank-app authentication are separate safeguards. If an app is locked, follow its on-screen PIN or password prompt.
+Use `/ubs card pay <amount> from <checking>` to select one of your eligible checking accounts, including at another bank. Read the updated statement after payment. For a disputed deposit-account entry, start with ATM history. [How to dispute an entry](wiki:statements).

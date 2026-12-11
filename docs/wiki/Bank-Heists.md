@@ -1,19 +1,8 @@
-# Bank Heists
+# Plan a Minecraft bank heist
 
-UBS 2.0 adds server-authoritative multiplayer bank heists inspired by coordinated tactical heist games. Heists use physical bank premises and world objects; they are not a chat-only payout roll.
+Open `/heist` to enter the in-game planner. Choose an eligible target, invite the crew and wait for every accepted member to ready up. Read the planner's blocker when a bank is unavailable. A missing premise exit, cooldown or active session can prevent selection.
 
-## Starting a Heist
-
-Open the planner with `/heist`, `/heist plan`, or `/bank heist`.
-
-1. Create or open a planning session.
-2. Invite crew members and wait for acceptance.
-3. Select an eligible bank premise.
-4. Have every accepted member ready up.
-5. The leader starts the countdown.
-6. Enter the target, breach security, collect loot, and extract before the deadline.
-
-Use `/heist abandon` to leave. If the final member abandons, the session ends and recoverable world state is restored.
+Follow the in-game objective and timer, use the prompted interaction key and carry recovered loot to the marked extraction zone. Check the crew's progress before leaving the target area. Use `/heist abandon` to leave the session. Operators can inspect a stuck session from [bank and heist administration](Bank-Administration.md).
 
 ## Eligibility
 
@@ -90,4 +79,3 @@ When time expires, the heist is abandoned, a member walks too far away, the serv
 ## Addon Integration
 
 Use `UltimateBankingApiProvider.heists()` for immutable session/target snapshots and planning actions. Register modded doors through `HeistDoorAdapterRegistry` and custom loot values through `HeistLootValueRegistry`.
-

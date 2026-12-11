@@ -1,17 +1,11 @@
-# Safes, RFID and alarms
+# Configure readers, safes and alarms
 
-> Secure property and configure access.
+## RFID door access
 
-## RFID
+Configure the scanner, required level and success or failure signal target. Write a grant to the access card for that reader. A matching access level alone does not grant passage. Test with an authorized player and check the selected target block and face if the door fails to respond.
 
-RFID scanners and cards control access to linked outputs. Owners configure scanner identity, authorization and success or failure behavior; a card must be authorized for the reader and access level.
+## Investigate a safe
 
-## Safe activity
+Review access logs and the bank's alarm settings in **Safe**. For a failed rental or private viewing, open [vault setup](wiki:vault-setup) to inspect the door, row and viewing room.
 
-Safe and vault management records access and activity for supported doors and inventory surfaces. Review the activity panel to investigate openings, closings or removed contents.
-
-## Alarms
-
-Bank alarm settings live in the Safe app. A custom .ogg can be imported from the client file picker. Test Sound restarts the preview; Stop Test stops it.
-
-On a dedicated server, each player needs the sound available to their client to hear a custom local import.
+Use **Test Sound** and **Stop Test** to preview a configured alarm. A locally imported sound must be available to each client that needs to play it.

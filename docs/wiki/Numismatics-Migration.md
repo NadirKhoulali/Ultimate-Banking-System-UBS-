@@ -1,14 +1,6 @@
-# Create: Numismatics Migration
+# Migrate a Create Numismatics economy
 
-UBS can migrate a Create: Numismatics economy without inventing an exchange rate or silently skipping stored currency. The migration is an administrator-only, resumable operation for Minecraft 1.21.1 NeoForge servers.
-
-Open the setup with:
-
-```text
-/ubs admin migrate numismatics
-```
-
-Permission level `3` is required.
+Use this wizard to convert a Numismatics economy. For an existing UBS world, follow [the UBS version upgrade procedure](Migration-Guide.md).
 
 ## Official Denominations
 

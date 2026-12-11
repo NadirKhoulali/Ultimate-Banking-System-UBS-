@@ -1,6 +1,6 @@
-# Developer API
+# Java API reference
 
-UBS exposes server-side Java interfaces for NeoForge `1.21.1`. Version `2.2.0` is the current API release and includes the authoritative economy module plus the general organization-account API: namespaced external ownership, shared access, fine-grained permissions, lifecycle controls, durable operation receipts, audit queries, persisted events, bank-status events, limits, and atomic money movement. The earlier finance, cash, notification, market-price, bank, shop, heist, and discovery interfaces remain available.
+Target UBS 2.2.0 on Minecraft 1.21.1. Start with the [integration tutorial](Developer-Integration-Tutorial.md) for dependencies and a working call. Use the module for the domain you are changing, then inspect the returned result and operation ID.
 
 ## Entry Points
 
@@ -14,6 +14,7 @@ var shops = UltimateBankingApiProvider.shops();
 var heists = UltimateBankingApiProvider.heists();
 var economy = UltimateBankingApiProvider.economy();
 var organizations = UltimateBankingApiProvider.organizations();
+var jobs = UltimateBankingApiProvider.jobs();
 ```
 
 `finance.getApiVersion()`, `economy.getApiVersion()`, and `organizations.getApiVersion()` return `2.2.0`.
@@ -341,7 +342,7 @@ The activity bridge ignores creative and spectator players. Mod integrations tha
 
 ### Daily quests, milestones, and achievements
 
-Each job receives three deterministic daily cards. Lumberjack retains its established raw/product/earnings rotation; the other careers rotate through job-specific activity, sale, and settlement templates. The reset is every 24 real-world hours at the UTC day boundary, survives restarts, and is returned to clients as `dailyQuestResetEpochSeconds`. Minecraft time is used separately for the existing payout/supply caps.
+Each job receives three deterministic daily cards. Lumberjack retains its established raw/product/earnings rotation; the other careers rotate through job-specific activity, sale, and settlement templates. The reset follows midnight in the world’s saved banking zone. Clients receive the exact instant in `dailyQuestResetEpochSeconds`, including on daylight-saving transition days. Payout and supply day keys are local calendar epoch days.
 
 Every job has a shared five-level milestone track at levels `5, 10, ..., 100`. Rewards improve the verified job payout rate, sale XP certification, daily payout room, or normalized intake capacity. Job-specific achievement cards add fieldwork, trade, contract, exploration, career, and job-themed objectives. Rewards are server-created and may contain digital money, job XP, or a persisted random item from a loaded non-vanilla mod. Claiming is one-time and requires the player's active job; the client supplies only the achievement ID.
 

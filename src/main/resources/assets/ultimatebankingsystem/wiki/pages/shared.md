@@ -1,15 +1,9 @@
-# Joint and business accounts
+# Share a joint or business account
 
-> Share account access with clear ownership.
+## Joint ownership
 
-## Joint accounts
+Use `/account joint create <player> <bankName>` where the bank allows it. Open `/account joint info <accountId>` to confirm membership before depositing. Use the joint commands when withdrawing, transferring or closing the account.
 
-`/account joint create <player> <bankName>` creates a shared account. `/account joint info <accountId>` shows its members and state.
+## Business access
 
-Joint deposit, withdraw, transfer and close commands are listed by `/account help`. Check each bank's eligibility and limits before creating one.
-
-## Business accounts
-
-`/account business create <label> <bankName>` opens a business account where allowed. The owner can grant or revoke roles and transfer ownership with the `/account business` commands.
-
-Assign only the access needed for a player's duties; business account ownership and individual access are distinct.
+Use `/account business create <label> <bankName>` to open an eligible business account. Review each player's role before granting withdrawal or management access. Transfer ownership explicitly when the person responsible changes. Use [institutional accounts](wiki:organizations) for an organization managed by an integration.

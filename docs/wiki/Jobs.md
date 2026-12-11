@@ -1,8 +1,6 @@
-# UBS Jobs
+# Career catalog and payout rules
 
-UBS jobs are server-authoritative career routes for earning digital money from useful Minecraft work. Most jobs follow the Lumberjack contract: a player applies at the Job Market, progress is stored independently for that job, supported activity is recorded without trusting the client, eligible plain goods can be sold at the matching buyer, and the server deposits the payout into the player's UBS primary account. Courier is the intentional exception: it is a dispatch-and-delivery route, not a selling desk.
-
-The shared contract is deliberately small. The catalog is discovered from the loaded item registry, daily cards are deterministic, level progress and achievements are persisted per job, and all sale validation happens again when the player confirms a sale. This keeps the feature compatible with content mods without making UBS depend on any one content mod.
+Use the [Job Market](Job-Market.md) to start a career, the [buyer guide](Job-Buyers.md) to complete a sale, and the [Courier Dispatcher guide](NPC-Courier.md) for sealed parcels. The role-by-role catalog below explains eligible goods, objectives and progression.
 
 ## Player Flow
 
@@ -17,7 +15,7 @@ A sale needs an UBS primary account. Modified stacks, including named, enchanted
 
 ## Shared Progression
 
-Every job has three daily cards. Lumberjack keeps its established raw-log, finished-product, and earnings cards. Other jobs rotate through activity, sale, and settlement cards with job-specific names. The rotation uses real-world UTC days, resets every 24 hours, and survives a server restart. Existing payout and supply limits continue to use Minecraft days, so operators can tune economic pacing separately from quest cadence.
+Every job has three daily cards. Lumberjack keeps its established raw-log, finished-product, and earnings cards. Other jobs rotate through activity, sale, and settlement cards with job-specific names. Quest cards and daily allowances follow midnight in the world’s banking zone. Market spotlights rotate every six real hours by default. A market refresh preserves the day’s payout usage.
 
 Every fifth level from 5 through 100 has a milestone card. The implemented banking-themed effects rotate between:
 

@@ -1,6 +1,6 @@
 # Currency denominations
 
-> The UBS cash items, shown with their current in-game item models. Hover a model for its item tooltip.
+Check the face value before depositing mixed tender. Hover over a bill or coin to inspect its item. For bundled currency, open [money straps and stacks](wiki:money-stacks).
 
 ## Bills
 

@@ -1,13 +1,13 @@
-# Developer Integration Tutorial
+# Integrate a NeoForge mod with UBS
 
-This guide targets UBS `2.1.1`, Minecraft `1.21.1`, NeoForge, and Java `21`.
+Add UBS to a Java 21 development environment, discover its API and call it from the logical server thread. Use the [API reference](Developer-API.md) for complete request and result types.
 
 ## 1. Identity
 
 - Mod ID: `ultimatebankingsystem`
 - Group: `net.austizz.ultimatebankingsystem`
 - Artifact: `ultimatebankingsystem`
-- API version: `2.1.1`
+- API version: `2.2.0`
 
 ## 2. Add UBS to Development
 
@@ -19,16 +19,16 @@ repositories {
 }
 
 dependencies {
-    compileOnly name: "ultimatebankingsystem-2.1.1"
-    localRuntime name: "ultimatebankingsystem-2.1.1"
+    compileOnly name: "ultimatebankingsystem-2.2.0"
+    localRuntime name: "ultimatebankingsystem-2.2.0"
 }
 ```
 
 For local Maven publication, run `gradlew.bat publishToMavenLocal` in UBS and add `mavenLocal()` plus:
 
 ```gradle
-compileOnly "net.austizz.ultimatebankingsystem:ultimatebankingsystem:2.1.1"
-localRuntime "net.austizz.ultimatebankingsystem:ultimatebankingsystem:2.1.1"
+compileOnly "net.austizz.ultimatebankingsystem:ultimatebankingsystem:2.2.0"
+localRuntime "net.austizz.ultimatebankingsystem:ultimatebankingsystem:2.2.0"
 ```
 
 Do not shade or jarJar UBS.
@@ -41,7 +41,7 @@ Required integration:
 [[dependencies.yourmod]]
 modId="ultimatebankingsystem"
 type="required"
-versionRange="[2.1.1,)"
+versionRange="[2.2.0,)"
 ordering="AFTER"
 side="BOTH"
 ```

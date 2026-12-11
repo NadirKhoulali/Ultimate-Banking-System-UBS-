@@ -1,13 +1,11 @@
-# Operator quick start
+# Set up a multiplayer server
 
-> Server setup and important administration entry points.
+## Before opening to players
 
-## Before players join
+Install matching UBS versions on the clients and server. Configure the banking zone before the world's first calendar-enabled start. Confirm the result with `/ubs time`. Use `/ubs admin` for the commands available to your permission level.
 
-Keep a backup of the world before changing banking data or importing an economy. Review the UBS common configuration for account, bank, shop, job and heist policy.
+Place a bank teller and ATM for banking. Place a Job Market and a buyer for a career that players can use. Test opening checking, depositing money, buying or selling one item and reopening the statement.
 
-Use `/ubs admin` for available operator commands and `/wiki` for the same in-game guide players see. Commands are permission-gated; opening this page grants no operator access.
+## Build a demonstration world
 
-## World setup
-
-Place ATMs and bank tellers where accounts should be accessible. For jobs, spawn a Job Market and matching buyer/dispatcher NPCs. For stores, use claims and linked cashier, stockroom and display blocks.
+In a disposable world, use `/ubs admin seed banking`, `/ubs admin seed shopmanager` or `/ubs admin seed orderboard`. These create real demonstration records. The retail seeds give you a store and pallet for testing inventory, routes and rankings. See [server upgrades](wiki:admin-migration) before moving an existing server forward.

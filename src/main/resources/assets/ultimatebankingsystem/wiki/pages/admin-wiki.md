@@ -1,8 +1,8 @@
 # Writing guide pages
 
-> The bundled guide lives at `assets/ultimatebankingsystem/wiki/pages/*.md` inside the mod source.
+Register a page in the bundled wiki index and keep its ID stable so existing links continue to work.
 
-## Standard Markdown
+## Page structure and navigation
 
 Pages use CommonMark: headings, paragraphs, **bold**, *italic*, `inline code`, code blocks, lists, blockquotes, horizontal rules, links and images. GitHub-style pipe tables and ~~strikethrough~~ also work. Links to another guide page use `[label](wiki:currency)`.
 

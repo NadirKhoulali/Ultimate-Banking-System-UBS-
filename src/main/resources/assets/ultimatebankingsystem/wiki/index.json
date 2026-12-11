@@ -3,44 +3,50 @@
     {
       "id": "start",
       "category": "Start here",
-      "title": "Welcome to UBS",
-      "summary": "Banking, shops, jobs and security in one place."
+      "title": "Your first bank account",
+      "summary": "Open checking, choose a primary account and make your first deposit."
+    },
+    {
+      "id": "desktop",
+      "category": "Start here",
+      "title": "Use the Business Manager PC",
+      "summary": "Find the right app for a bank, shop, purchase or delivery."
     },
     {
       "id": "help",
       "category": "Start here",
-      "title": "Common questions",
-      "summary": "Quick fixes for the most common stumbling blocks."
+      "title": "Troubleshoot a blocked action",
+      "summary": "Find the next check when a payment, sale, rental or delivery fails."
+    },
+    {
+      "id": "hud",
+      "category": "Start here",
+      "title": "Set your HUD and cash-risk preferences",
+      "summary": "Choose a HUD style, track an account and check pickpocket opt-in."
+    },
+    {
+      "id": "pc-files",
+      "category": "Start here",
+      "title": "Find files and use PC utilities",
+      "summary": "Import artwork, inspect images and return to app windows."
     },
     {
       "id": "accounts",
       "category": "Banking",
-      "title": "Accounts and balances",
-      "summary": "Open, inspect and choose a primary account."
-    },
-    {
-      "id": "atm",
-      "category": "Banking",
-      "title": "Using an ATM",
-      "summary": "PIN access, cash, transfers and account settings."
+      "title": "Choose and manage an account",
+      "summary": "Find a player's accounts and select the one that should receive payments."
     },
     {
       "id": "transfers",
       "category": "Banking",
-      "title": "Transfers and requests",
-      "summary": "Move money safely between players and accounts."
-    },
-    {
-      "id": "shared",
-      "category": "Banking",
-      "title": "Joint and business accounts",
-      "summary": "Share account access with clear ownership."
+      "title": "Pay a player or transfer between accounts",
+      "summary": "Choose a source, confirm the recipient and find the posted entry."
     },
     {
       "id": "cash",
       "category": "Banking",
-      "title": "Cash and wallets",
-      "summary": "Physical tender, cash storage and deposits."
+      "title": "Deposit cash and carry valuables",
+      "summary": "Choose bills, coins, a wallet or a briefcase for the task."
     },
     {
       "id": "currency",
@@ -55,148 +61,238 @@
       "summary": "Bundle 100 matching bills and place cash piles."
     },
     {
-      "id": "cards",
-      "category": "Banking",
-      "title": "Cards and phone",
-      "summary": "Bank cards, mobile access and contactless payment."
-    },
-    {
       "id": "documents",
       "category": "Banking",
-      "title": "Notes and cheques",
-      "summary": "Issue account-backed payment documents."
+      "title": "Write a note or named cheque",
+      "summary": "Create an account-backed instrument and check it before redemption."
     },
     {
-      "id": "hud",
+      "id": "shared",
       "category": "Banking",
-      "title": "Balance HUD and pickpocket",
-      "summary": "Personal display and cash-risk settings."
+      "title": "Share a joint or business account",
+      "summary": "Choose members, inspect roles and route a business payment."
+    },
+    {
+      "id": "organizations",
+      "category": "Banking",
+      "title": "Shared and institutional accounts",
+      "summary": "Identify the account owner and check the permission for a requested action."
+    },
+    {
+      "id": "atm",
+      "category": "Banking",
+      "title": "Use an ATM",
+      "summary": "PIN withdrawal, cash deposits, history, transfers and disputes."
+    },
+    {
+      "id": "statements",
+      "category": "Banking",
+      "title": "Statements and transaction disputes",
+      "summary": "Read a month's activity, identify transfers and follow a disputed entry."
+    },
+    {
+      "id": "cards",
+      "category": "Banking",
+      "title": "Debit cards and credit card bills",
+      "summary": "Choose a card, check your available credit and pay from checking."
     },
     {
       "id": "loans",
       "category": "Banking",
-      "title": "Loans and credit",
-      "summary": "Borrowing, repayments and credit status."
+      "title": "Borrow and repay a loan",
+      "summary": "Preview an offer, confirm the terms and track installments."
+    },
+    {
+      "id": "calendar",
+      "category": "Banking",
+      "title": "Banking dates and daily resets",
+      "summary": "Find the world's time zone and the deadline that applies to your agreement."
+    },
+    {
+      "id": "phone",
+      "category": "Banking",
+      "title": "Use the smartphone",
+      "summary": "Sign into a banking session, pay a request and find a conversation."
     },
     {
       "id": "safebox",
       "category": "Banking",
-      "title": "Safety deposit boxes",
-      "summary": "Store and recover items through bank services."
+      "title": "Rent and visit a deposit box",
+      "summary": "Check eligibility, rental price and how to finish a private viewing."
+    },
+    {
+      "id": "teller",
+      "category": "Banking",
+      "title": "Use a bank teller",
+      "summary": "Choose a deposit product, handle cash or instruments and visit a rented box."
+    },
+    {
+      "id": "valuables",
+      "category": "Banking",
+      "title": "Store cash, bars and valuables",
+      "summary": "Choose between a personal safe, a metal pallet and a bank rental."
     },
     {
       "id": "bank-ownership",
-      "category": "Banking",
-      "title": "Owning a bank",
-      "summary": "Charters, tellers, premises and owner controls."
+      "category": "Bank management",
+      "title": "Run a bank from the PC",
+      "summary": "Switch banks, inspect a customer and act on the right account."
+    },
+    {
+      "id": "products",
+      "category": "Bank management",
+      "title": "Create products and change card artwork",
+      "summary": "Offer accounts or credit lines and move eligible customers to another product."
+    },
+    {
+      "id": "bank-finance",
+      "category": "Bank management",
+      "title": "Lending, transfers and reserves",
+      "summary": "Price a loan, work an application and check settlement capacity."
+    },
+    {
+      "id": "bank-governance",
+      "category": "Bank management",
+      "title": "Staff, governance and compliance",
+      "summary": "Handle employee access, compensation, ownership decisions and appeals."
+    },
+    {
+      "id": "workforce",
+      "category": "Bank management",
+      "title": "Pay employees and review offers",
+      "summary": "Find payroll policy, unpaid wages, notices and payslips."
+    },
+    {
+      "id": "vault-setup",
+      "category": "Bank management",
+      "title": "Set up premises and a working vault",
+      "summary": "Resolve missing steps, assign a box to a player and set rent."
     },
     {
       "id": "shopping",
       "category": "Shops",
-      "title": "Shopping in stores",
-      "summary": "Browse displays, use baskets and pay at checkout."
+      "title": "Buy from a store",
+      "summary": "Find the price, collect goods and pay at the shop's cashier."
     },
     {
       "id": "terminals",
       "category": "Shops",
-      "title": "Payment terminals",
-      "summary": "Fixed checkout and handheld charges."
-    },
-    {
-      "id": "shop-owner",
-      "category": "Shops",
-      "title": "Running a shop",
-      "summary": "Claims, shelves, stockrooms, staff and settlement."
+      "title": "Charge a purchase at a terminal",
+      "summary": "Set the receiving account and confirm the result of a sale."
     },
     {
       "id": "vending",
       "category": "Shops",
-      "title": "Vending machines",
-      "summary": "Set products, prices and physical stock."
+      "title": "Stock a vending machine",
+      "summary": "Connect the receiving account and fill a priced product slot."
+    },
+    {
+      "id": "shop-owner",
+      "category": "Shops",
+      "title": "Open and operate a shop",
+      "summary": "Claim a plot, connect checkout and find the next store upgrade."
+    },
+    {
+      "id": "webshop",
+      "category": "Shops",
+      "title": "Order equipment from Retail Webshop",
+      "summary": "Choose supplies, a paying account and the delivery destination."
+    },
+    {
+      "id": "order-board",
+      "category": "Shops",
+      "title": "Post and deliver a shop order",
+      "summary": "Select a destination pallet, complete a route and read the courier rankings."
     },
     {
       "id": "jobs",
       "category": "Jobs",
-      "title": "The Job Market",
-      "summary": "Apply for work and earn digital UBS money."
+      "title": "Start a career at the Job Market",
+      "summary": "Join a role, earn your first payout and find the next milestone."
     },
     {
       "id": "job-selling",
       "category": "Jobs",
-      "title": "Selling job products",
-      "summary": "Catalogs, buyers, quotas and modifiers."
-    },
-    {
-      "id": "courier",
-      "category": "Jobs",
-      "title": "Courier deliveries",
-      "summary": "Accept, carry and complete NPC delivery routes."
+      "title": "Sell goods to a job buyer",
+      "summary": "Check eligible inventory and confirm the buyer's current offer."
     },
     {
       "id": "job-progress",
       "category": "Jobs",
-      "title": "Levels, quests and achievements",
-      "summary": "Track progress and claim job rewards."
+      "title": "Track career levels and rewards",
+      "summary": "Read a roadmap milestone, finish daily cards and claim achievements."
     },
     {
-      "id": "heists",
-      "category": "Heists and security",
-      "title": "Bank heists",
-      "summary": "Plan a crew, breach a bank and extract."
+      "id": "courier",
+      "category": "Jobs",
+      "title": "Deliver an NPC parcel",
+      "summary": "Read the route, carry the sealed parcel and collect your reward."
     },
     {
       "id": "security",
-      "category": "Heists and security",
-      "title": "Safes, RFID and alarms",
-      "summary": "Secure property and configure access."
+      "category": "Security",
+      "title": "Configure readers, safes and alarms",
+      "summary": "Check which reader a card opens and where its signal is sent."
+    },
+    {
+      "id": "heists",
+      "category": "Security",
+      "title": "Plan a Minecraft bank heist",
+      "summary": "Read the target requirements and follow the crew's session through extraction."
     },
     {
       "id": "admin-start",
       "category": "Operator",
-      "title": "Operator quick start",
-      "summary": "Server setup and important administration entry points."
+      "title": "Set up a multiplayer server",
+      "summary": "Choose banking time, place service NPCs and verify one complete transaction."
     },
     {
       "id": "admin-jobs",
       "category": "Operator",
-      "title": "Job NPC administration",
-      "summary": "Place role-specific NPCs and manage appearances."
+      "title": "Place a Job Market and buyers",
+      "summary": "Give each supported role a working NPC and check a sale."
     },
     {
       "id": "admin-shops",
       "category": "Operator",
-      "title": "Shop and shelf tools",
-      "summary": "Batch-fill displays and inspect shop setup."
+      "title": "Fill empty retail displays",
+      "summary": "Select source goods, preview prices and inspect the resulting shelves."
     },
     {
       "id": "admin-claims",
       "category": "Operator",
-      "title": "Claim tools",
-      "summary": "Select shop, stockroom, bank and safe regions."
+      "title": "Select a plot, room or pallet",
+      "summary": "Apply a world selection and check its saved bounds."
     },
     {
       "id": "admin-banks",
       "category": "Operator",
-      "title": "Bank and heist administration",
-      "summary": "Approvals, premises and heist recovery."
+      "title": "Inspect banks and recover heist sessions",
+      "summary": "Find a bank, check its physical service and inspect an active session."
     },
     {
       "id": "admin-migration",
       "category": "Operator",
-      "title": "Importing another economy",
-      "summary": "Preview and migrate data with backups."
+      "title": "Upgrade UBS or import an economy",
+      "summary": "Protect the world, validate balances and distinguish the two migration tools."
     },
     {
       "id": "admin-config",
       "category": "Operator",
-      "title": "Configuration and limits",
-      "summary": "What operators can tune and how time is interpreted."
+      "title": "Configure the economy and calendar",
+      "summary": "Find the setting responsible for a limit or a reset time."
     },
     {
       "id": "admin-wiki",
       "category": "Operator",
       "title": "Writing guide pages",
       "summary": "Markdown tables, links and item or texture previews."
+    },
+    {
+      "id": "admin-integrations",
+      "category": "Operator",
+      "title": "Connect server integrations",
+      "summary": "Find the Java API, economy reconciliation and optional leaderboard integrations."
     }
   ]
 }

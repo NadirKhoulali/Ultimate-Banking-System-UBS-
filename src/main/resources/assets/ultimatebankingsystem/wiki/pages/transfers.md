@@ -1,15 +1,11 @@
-# Transfers and requests
+# Pay a player or transfer between accounts
 
-> Move money safely between players and accounts.
+## Choose how to pay
 
-## Send and transfer
+Use `/ubs pay <player> <amount>` for a payment from your default account. For a particular source and destination, copy both account IDs and use `/ubs account transfer <senderAccountId> <receiverAccountId> <amount>`. Verify them before sending.
 
-`/account send <player> <amount>` sends from your primary account. `/account transfer <fromAccountId> <toAccountId> <amount>` moves money between accounts.
+## Ask someone to pay
 
-You can also use the ATM transfer screen. Review the destination before confirming; transfers are real account transactions.
+Use `/ubs request <player> <amount>` to ask an online player. The recipient reviews and accepts or declines. Check the request status before sending a second request.
 
-## Payment requests
-
-`/account payrequest <player> <amount> [destinationAccountId]` asks another player to pay. The recipient can review, accept or decline from chat or the ATM Pay Requests screen.
-
-A request is not a payment until the recipient accepts it.
+If a transfer is refused, check the source balance, freeze status, applicable transfer limits and, for another bank, settlement capacity. Use [statements](wiki:statements) to find the original entry.

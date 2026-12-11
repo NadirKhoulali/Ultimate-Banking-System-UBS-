@@ -1,39 +1,20 @@
-# Running a shop
+# Open and operate a shop
 
-> Set up a shop, supply its displays and manage access.
+## Get the store ready
 
-## Start with the Business Manager
+1. Open **Shop Manager** on the PC. Select a store in the shop switcher, or create one. Check the store name in the header.
+2. Open **Premises** and claim the shop plot with two corners. Define the stockroom and link delivery pallets intended for this store.
+3. Set the settlement account. Use **Checkout & POS** to inspect the checkout terminal, linked cashier and shopping supplies. Follow each blocked readiness item before opening.
+4. Stock a shelf or display, set its price and check the published hours. Test a purchase, then check the stock count and settlement record.
 
-Create a shop in the Business Manager PC and follow its setup objectives. Claim the sales area and stockroom, choose checkout, then link the cashier, terminal and displays required by your shop type. A missing setup objective usually means a region or link has not been saved yet.
+## Run a shift
 
-If a linked block is in an unloaded chunk, load that area before changing the setup. Saved links can remain valid while the chunk is unloaded.
+Use Inventory for displays and prices, Stockroom for replenishment, Cashier roster for employees, and Finance for revenue and settlement. Under Hours & lighting, check the server time zone, overnight shifts and closed-hours stockroom access. Grant staff the role needed for their work.
 
-## Shelves and stock
+## Expand
 
-Open Shelf Manager to move between shelves. Set the displayed item, save a price and provide stock where required. **Set From Inventory** copies an item you carry; **Take Stock** returns physical stock. Creative shelves show infinite stock, so restocking them has no effect.
+Open **Level roadmap** and select a level to read the requirements and unlocks. Post a [delivery order](wiki:order-board) when a courier should bring stock. Use the [Retail Webshop](wiki:webshop) to order store equipment.
 
-![Shelf Manager with item, price and stock controls](screenshot:ultimatebankingsystem:42?width=2560&height=1440)
+![Store readiness identifies the checkout problem at Juniper Supply.](screenshot:ultimatebankingsystem:75?width=1600&height=900)
 
-The shop PC's Inventory and Orders views help you follow restocking, accepted orders and deliveries. Check these after a display appears empty or an order remains pending.
-
-## Hours, lighting and permissions
-
-Hours & Lighting stores one authoritative schedule in the **server timezone**. The Time: Local toggle changes only the display; edits still affect the server schedule. Closed-hours courier access and stockroom lighting are separate controls.
-
-![Shop hours shown in server time](screenshot:ultimatebankingsystem:43?width=2560&height=1440)
-
-![Same schedule shown in local time](screenshot:ultimatebankingsystem:44?width=2560&height=1440)
-
-Delegate duties through staff roles and permissions. Grant only the stock, checkout or finance access a helper needs.
-
-## Stockroom claim
-
-Claim mode marks two opposite corners of the stockroom. Review the outline and displayed dimensions, then Apply; the selection clears after a successful region is added. Save & Exit closes the workspace without losing an already saved claim.
-
-![Stockroom region corners and preview](screenshot:ultimatebankingsystem:45?width=2560&height=1440)
-
-![Stockroom claim added](screenshot:ultimatebankingsystem:46?width=2560&height=1440)
-
-![Exit confirmation after saving a claim](screenshot:ultimatebankingsystem:47?width=2560&height=1440)
-
-Shop-linked fixed terminals are controlled through checkout setup; they cannot be reconfigured by shift-right-clicking the terminal itself. See [Payment terminals](wiki:terminals).
+![Select a milestone on the shop roadmap to inspect its requirements.](screenshot:ultimatebankingsystem:81?width=1600&height=900)

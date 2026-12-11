@@ -1,17 +1,13 @@
-# Balance HUD and pickpocket
+# Set your HUD and cash-risk preferences
 
-> Personal display and cash-risk settings.
+## Choose the appearance
 
-## Balance HUD
+Workbench is the default for a fresh client preference. Use `/ubshud` to view your settings. Try `/ubshud style iris`, `/ubshud style merchant` or `/ubshud style workbench`. Brassworks is available with Create installed. Your client saves your selection across worlds.
 
-`/account hud toggle` shows or hides the balance display. `/account hud primary` tracks the primary account; `/account hud account <accountId>` follows a specific one.
+## Choose the balance
 
-Move it with `/account hud move <position>`. Command suggestions provide supported positions. The HUD is read-only; account actions still happen at the bank, ATM or account menu.
+Use `/account hud toggle` to show the balance, `/account hud primary` to follow your primary account or `/account hud account <accountId>` to track one account. Move it with `/account hud move <position>`.
 
-![Balance HUD in the game world](screenshot:ultimatebankingsystem:28?width=1131&height=707)
+## Pickpocket participation
 
-## Pickpocket
-
-`/account pickpocket status` checks your opt-in state. `/account pickpocket toggle` changes it. When disabled, you cannot pickpocket others and are protected from player pickpocket attempts.
-
-The pickpocket keybind is rebindable in Minecraft controls.
+Use `/account pickpocket status` to check your setting and `/account pickpocket toggle` to change it. With participation disabled, other players cannot pickpocket you and you cannot pickpocket them.

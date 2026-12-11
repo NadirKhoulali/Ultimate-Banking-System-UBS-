@@ -1,27 +1,22 @@
-# ATM Flow
+# Use an ATM
 
-## Access Sequence
+## Sign in
 
-1. Open ATM block.
-2. Account selection phase:
-   - if a primary account exists, it is preselected
-   - player can switch to another owned account
-3. PIN phase:
-   - no PIN set: player must create and confirm a 4-digit PIN
-   - PIN set: player must authenticate with the 4-digit PIN
-4. Main ATM menu opens after successful PIN auth.
+Use an ATM, select the account and follow the PIN prompt. For first use, set and confirm a four-digit PIN. On later visits, enter the existing PIN. Check the account shown on the next screen. Use a debit card when the machine requests one.
 
-## Main ATM Actions
+## Deposit or withdraw cash
 
-- `Balance Inquiry`
-- `Withdraw Cash`
-- `Deposit Cash`
-- `Transfer Funds`
-- `Transaction History`
-- `Account Settings`
-- `Pay Requests`
+Select Deposit for physical tender you are putting into the account. Select Withdraw for cash you want to receive. Check the available balance, the ATM limit and any remaining daily allowance before confirming. Reopen History to verify the posted amount.
+
+## Investigate a payment
+
+Select a transaction in History to inspect it. Use the dispute action, enter a reason that identifies the problem and submit once. Return to the same entry for the status and the bank's response. See [statements and disputes](Statements-and-Disputes.md).
+
+![ATM main menu](images/guide-07.png)
 
 ## Withdraw Rules
+
+Temporary limits expire according to elapsed real time. Changing the Minecraft day or sleeping through the night does not end a temporary limit. When it expires, the permanent personal limit applies again, subject to the bank’s limits.
 
 Validation path:
 

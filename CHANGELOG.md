@@ -2,6 +2,33 @@
 
 All notable changes to Ultimate Banking System are documented here.
 
+## [2.2.0] - 2026-12-11
+
+### Added
+
+- Rewritten hosted and in-game guides with new captures of the native banking, retail and courier apps.
+
+- Native PC apps for banking, shop management, online shopping and courier orders.
+- Bank products, separate debit and credit cards, monthly statements and transaction disputes.
+- Walk-in deposit box rentals and per-player rental policies.
+
+### Changed
+
+- Workbench is the default HUD style for new client preferences.
+
+- Banking deadlines use the real-world calendar. Existing worlds receive a backup of the affected files before calendar conversion.
+- The default GameTest server runs the complete suite across all eight UBS namespaces.
+
+### Fixed
+
+- Freed empty deposit-box slots written by early releases and retained undecodable nonempty item records on failed withdrawals.
+
+- Expired viewing sessions and revoked box assignments can no longer keep a deposit box menu authorized.
+- Login synchronization checks that the client supports each affected packet.
+- Corrected the ATM expiry and claim fixtures, isolated vault structures, and removed an invalid duplicate texture path.
+
+See the [upgrade instructions](docs/release/RELEASE_NOTES_2.2.0.md) before updating an existing world.
+
 ## [2.1.2] - 2026-08-28
 
 ### Added

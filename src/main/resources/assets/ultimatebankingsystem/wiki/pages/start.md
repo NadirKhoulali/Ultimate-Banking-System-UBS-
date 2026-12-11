@@ -1,15 +1,14 @@
-# Welcome to UBS
+# Your first bank account
 
-> Banking, shops, jobs and security in one place.
+## Start at the Central Bank
 
-## Your first account
+1. Run `/ubs account open`. Open `/ubs account list` and select the new checking account. Keep its account ID for transfers.
+2. Visit an ATM. Choose the account, follow the PIN prompts and open the cash deposit screen. Check the amount before confirming.
+3. Return to History to find the deposit. Use `/ubs balance` to check your primary balance. For another bank's products, visit its teller.
 
-Run `/account open` to create a Central Bank checking account. This command does not open accounts at player-run banks; use that bank's teller instead.
+## Choose your next task
 
-Run `/account info list` to see your accounts, then `/account primary set <accountId>` to choose the account used by default.
+[Pay another player](wiki:transfers) · [Use a card](wiki:cards) · [Earn at a job](wiki:jobs) · [Open the PC apps](wiki:desktop). Reopen this guide with `/wiki`. Search for the thing you can see on screen, such as **statement**, **pallet** or **PIN**.
 
-## Where to go next
 
-Use an ATM for PIN-protected banking. Visit a Job Market NPC to apply for a job and earn money. Shops let you buy and sell with UBS accounts.
-
-Search above or choose a topic on the left. `/wiki` and `/ubs wiki` reopen this guide at any time. New to cash? Start with [currency denominations](wiki:currency) and [money straps](wiki:money-stacks).
+[Visit the teller](wiki:teller) · [Choose HUD style](wiki:hud).

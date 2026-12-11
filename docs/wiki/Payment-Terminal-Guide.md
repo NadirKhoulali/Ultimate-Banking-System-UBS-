@@ -1,46 +1,22 @@
-# Payment Terminal Guide
+# Charge a purchase at a terminal
 
-UBS supports two payment terminal formats:
+## Counter terminal
 
-- `payment_terminal` block (placed in world)
-- `handheld_payment_terminal` item (portable player-to-player charging)
+Check the displayed price and pay using an eligible card or the offered account method. Wait for the approval or denial before repeating the interaction. At a cashier-linked terminal, manage checkout and the settlement account through the shop's controls.
 
-## Block
+## Handheld terminal
 
-- Block ID: `ultimatebankingsystem:payment_terminal`
-- Item model ID: `ultimatebankingsystem:payment_terminal`
+Shift-right-click the handheld terminal to set its label, amount and receiver. Save, check the amount and use it on the target player to attempt the charge. The handheld model handles payments. Use a fixed terminal for redstone feedback.
 
-Visual states:
+[How cards are funded](Debit-and-Credit-Cards.md) · [Shop checkout](Retail-Shop-System.md).
 
-- Idle: <img src="https://raw.githubusercontent.com/PixelForgeMods/Ultimate-Banking-System-UBS/main/src/main/resources/assets/ultimatebankingsystem/textures/block/payment_terminal.png" alt="Payment terminal idle" width="220"/>
-- Success: <img src="https://raw.githubusercontent.com/PixelForgeMods/Ultimate-Banking-System-UBS/main/src/main/resources/assets/ultimatebankingsystem/textures/block/payment_terminal_success.png" alt="Payment terminal success" width="220"/>
-- Denied: <img src="https://raw.githubusercontent.com/PixelForgeMods/Ultimate-Banking-System-UBS/main/src/main/resources/assets/ultimatebankingsystem/textures/block/payment_terminal_denied.png" alt="Payment terminal denied" width="220"/>
-
-## Placement and Interaction
-
-- Terminal rotates to face the placer on placement (90° steps).
-- Normal right-click: attempt payment.
-- Shift + right-click: open terminal configuration UI.
-- Only owner or OP (permission level 3) can configure.
-
-## Handheld Terminal
-
-- Item ID: `ultimatebankingsystem:handheld_payment_terminal`
-- While holding handheld and aiming at a player, an on-screen info panel shows:
-  - terminal name
-  - configured amount
-  - target player
-  - interaction hint
-- Right-click player: attempts payment against that target player.
-- Shift + right-click (air or player): opens handheld configuration UI.
-- Handheld supports idle/success/denied visual states in-hand.
-- Handheld has no redstone outputs.
+![Fixed terminal approved payment](images/guide-24.png)
 
 ## Payment Source Rules
 
 When a player pays at terminal:
 
-- If the player is holding a valid UBS credit card, terminal uses the card-linked account.
+- A held debit card spends from its deposit account. A held credit card charges its credit line, including cards issued to players who have no deposit account at that bank.
 - Otherwise terminal uses the player primary account.
 - If no primary account exists and no valid card is held, payment is denied.
 

@@ -1,4 +1,19 @@
-# Migration Guide
+# Upgrade an existing server or import another economy
+
+## Before the first 2.2.0 start
+
+1. Stop the server. Copy the complete world and config directories and retain the original UBS JAR.
+2. Install matching client and server JARs. Choose BankTimeZone in the common config before the first calendar-enabled start.
+3. On a copy of the world, compare a known customer's balances, transactions, card, open loan and box contents. Check shop stock and its linked account. Restart the server and repeat.
+4. The automatic copy of affected files is under the world's ubs-migrations/calendar-v1 directory. Keep data/ubs-bank-history with the bank file. Restore the original world, config and mod together when rolling back.
+
+Direct upgrades and restarts were verified from all 17 published NeoForge builds from 1.1.0 through 2.1.2 on Minecraft 1.21.1. Releases through 1.2.4 could write empty item records in safe-box slots. The new reader frees those slots. Recovering a missing item ID and quantity requires an earlier backup or manual replacement.
+
+## Import another economy
+
+For Create: Numismatics, open `/ubs admin import numismatics`, choose a source, review the conversion policy and run preflight. Read the reconciliation result before releasing maintenance mode. The import menu also supports file-based sources. Use the importer that matches the actual source economy.
+
+## Importing from other systems
 
 UBS can import account data from common server economy/banking plugins.
 

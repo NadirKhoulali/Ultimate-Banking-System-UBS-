@@ -1,15 +1,17 @@
-# Owning a bank
+# Run a bank from the PC
 
-> Charters, tellers, premises and owner controls.
+## Open the workspace
 
-## Starting out
+Sign in at a Business Manager PC and launch **UBS Bank Manager**. Use the bank selector to choose the institution. On Overview, compare customer deposits, declared reserves and the minimum reserve. Available for settlement is the amount above that minimum.
 
-Use `/bank help` to inspect player bank commands. Bank creation may require a charter, funds, playtime or operator approval depending on server settings.
+## Inspect a customer
 
-A custom bank's new customer accounts are opened through its teller, not `/account open`.
+Open **Accounts**, search for the player, and select their profile. Choose checking or savings to see its balance, ATM limit and cards. Flip a card to inspect the back. Staff see masked card information. Read the score and owner analysis alongside the customer's actual activity.
 
-## Operations
+Use **All accounts** in the statement to see both sides of a transfer between that player's accounts. Open a transaction for its reference. Use **Disputes** for case decisions.
 
-The Bank Owner PC manages premises, staff, bank policies, accounts, safety features and reporting. Set up a valid premise and staff so customers can use the bank.
+## Manage the bank
 
-Bank limits and interest rates can be constrained by server policy. A bank may be suspended, locked down or revoked; its status affects access.
+[Products and artwork](wiki:products) · [Lending and reserves](wiki:bank-finance) · [Staff, governance and compliance](wiki:bank-governance) · [Premises and vault setup](wiki:vault-setup). Open **Level roadmap** to inspect the next level's requirements and unlocks.
+
+![Available settlement funds, customer deposits and the reserve requirement on Overview.](screenshot:ultimatebankingsystem:74?width=1600&height=900)

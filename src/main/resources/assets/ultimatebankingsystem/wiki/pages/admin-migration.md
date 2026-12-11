@@ -1,15 +1,11 @@
-# Importing another economy
+# Upgrade UBS or import an economy
 
-> Preview and migrate data with backups.
+## Upgrade an existing UBS world
 
-## Numismatics
+Stop the server and back up the complete world and configuration. Keep the old JAR. On a copy, install the same 2.2.0 build on the server and clients. Check BankTimeZone before first start. Open a known account, card, active loan, shop and box, then restart and compare again.
 
-`/ubs admin import numismatics` opens the migration flow. Choose current-world data or an imported source file, define conversion policy, run a preflight scan, review the report and only then convert.
+Keep the bank data file and its sibling **ubs-bank-history** directory together. The automatic calendar backup covers affected files. For a full rollback restore the complete original backup with the old JAR.
 
-A full-economy conversion can affect accounts and physical items. Back up the world and keep the old mod installed until the process finishes; remove it only after the wizard instructs you, then restart.
+## Import another economy
 
-## Other imports
-
-`/ubs admin import` also offers CSV, EssentialsX, CMI and iConomy path-based imports. These are server-side paths, not arbitrary files on every player's computer.
-
-Never run migration on the only copy of a live world. Review the preflight totals and resolve warnings before committing.
+For Create: Numismatics, open `/ubs admin import numismatics`, choose a source, review the conversion policy and run preflight. Read the reconciliation result before releasing maintenance mode. The import menu also supports file-based sources. Use the importer that matches the actual source economy.

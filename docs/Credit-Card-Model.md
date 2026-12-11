@@ -26,6 +26,12 @@ Card tests cover per-stack text, leading CVC zeros, expiry formatting, exclusion
 of account data, blank cards, bounded names, and holder-name backfill while
 preserving existing card/account IDs.
 
+## Product artwork
+
+The silhouette follows the nominal 85.60 × 53.98 mm ID-1 face, with a 0.76 mm body and a 3.18 mm corner radius. ISO specifies the physical geometry. UBS uses five pixels per millimetre, rounded to a 428 × 270 px canvas per side, and permits source images up to 4096 px on either axis. Imports are centre-cropped and compressed within the existing per-face packet budget. Earlier 384 × 242 prints remain readable. [ISO/IEC 7810](https://www.iso.org/standard/70483.html)
+
+Card styles and imports supply the background. The same fixed front and back plates supply the chip, contactless mark, stripe and signature panel for the product editor, account page and item renderer. Printed values and payment behaviour come from the issued card record.
+
 ## Flipping the card
 
 Sneak + use toggles `ubs_cc_back_visible` on the held item and rotates the full

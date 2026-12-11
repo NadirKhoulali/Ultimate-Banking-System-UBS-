@@ -1,15 +1,5 @@
-# Bank heists
+# Plan a Minecraft bank heist
 
-> Plan a crew, breach a bank and extract.
+Open `/heist` to enter the in-game planner. Choose an eligible target, invite the crew and wait for every accepted member to ready up. Read the planner's blocker when a bank is unavailable. A missing premise exit, cooldown or active session can prevent selection.
 
-## Plan
-
-Open the planner with `/heist`, `/heist plan` or `/bank heist`. Choose an eligible bank, invite crew, ready up and start the countdown.
-
-A target can be unavailable because of cooldowns, premise setup, protection or another active heist. The planner reports eligibility.
-
-## Act and leave
-
-Heist tools include masks, lockpicks, saws, drills and RFID spoofers. Follow the HUD and in-world prompts to breach, collect supported loot and reach extraction before time runs out.
-
-`/heist abandon` leaves the heist. If the last crew member leaves, the heist ends. Moving too far from the target can also abandon participation.
+Follow the in-game objective and timer, use the prompted interaction key and carry recovered loot to the marked extraction zone. Check the crew's progress before leaving the target area. Use `/heist abandon` to leave the session. Operators can inspect a stuck session from [bank and heist administration](wiki:admin-banks).

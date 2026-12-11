@@ -1,6 +1,14 @@
-# RFID and Security
+# Configure readers, safes and alarms
 
-UBS RFID readers provide physical, server-authoritative access control for banks, shops, doors, and redstone targets.
+## RFID door access
+
+Configure the scanner, required level and success or failure signal target. Write a grant to the access card for that reader. A matching access level alone does not grant passage. Test with an authorized player and check the selected target block and face if the door fails to respond.
+
+## Investigate a safe
+
+Review access logs and the bank's alarm settings in **Safe**. For a failed rental or private viewing, open [vault setup](Safety-Deposit-Boxes.md) to inspect the door, row and viewing room.
+
+Use **Test Sound** and **Stop Test** to preview a configured alarm. A locally imported sound must be available to each client that needs to play it.
 
 ## RFID Scanner
 
@@ -55,4 +63,3 @@ The RFID spoofer is a heist tool. During a valid active heist it attempts to com
 - Keep signal targets inside the protected premise.
 - Use short success windows for public corridors.
 - Review Safe Access/door logs after an alarm.
-

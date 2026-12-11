@@ -1,15 +1,7 @@
-# Configuration and limits
+# Configure the economy and calendar
 
-> What operators can tune and how time is interpreted.
+Open the generated common configuration for server policy. Check the transaction, withdrawal, loan, job and shop sections before changing an individual bank. A bank may also apply product or account limits.
+ 
+**AccountTransactionLogLimit** sets the retained transaction count per account. The default is 10,000. Review the impact on older history before reducing it. Keep the world data and ledger history files together when copying a server.
 
-## Economy policy
-
-The UBS common config controls transaction limits, withdrawal limits, interest, credit, bank creation, shop behavior, job payouts and heist pacing. Check the generated config file for the exact key names and accepted ranges for this build.
-
-AccountTransactionLogLimit caps saved account history. The current default is 10,000; reducing it lowers saved data volume but shortens account statements.
-
-## Time
-
-Shop opening hours use the server timezone for enforcement. The shop UI can display those hours in the client's timezone without changing them.
-
-Job daily quests follow real-world UTC days. Some other limits advance by Minecraft days. Avoid relying on `/time add` to test real-world resets.
+Set **BankTimeZone** before the first calendar-enabled start. Confirm the world zone and next reset with `/ubs time`. Shop schedules use the server's schedule time and offer a client-local display. [Banking calendar](wiki:calendar) · [Upgrade procedure](wiki:admin-migration).

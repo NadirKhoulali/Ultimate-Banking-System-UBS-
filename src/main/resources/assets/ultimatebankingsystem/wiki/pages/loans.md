@@ -1,19 +1,11 @@
-# Loans and credit
+# Borrow and repay a loan
 
-> Borrowing, repayments and credit status.
+## Before accepting
 
-## Borrowing
+Run `/account loan request <amount>` to preview a personal loan. For a bank's named product, use `/bank loan apply "Bank Name" "Product Name" 2500` with that bank's actual product. Read the annual interest or fixed charge, term and installment amount. Use `/account loan confirm` to accept the quote or submit it for review as prompted.
 
-`/account loan request <amount>` previews a personal loan. This is a quote, not an immediate payout. Review the amount, interest and repayment terms before using `/account loan confirm` to accept the pending offer.
+## After confirmation
 
-![Loan offer preview in chat](screenshot:ultimatebankingsystem:29?width=997&height=347)
+Use `/account loan status` to check the application decision, outstanding principal and next payment. Keep funds in the repayment account ahead of the due date. A grace period or missed installment can affect future borrowing. Check `/account credit` for the UBS credit score.
 
-`/account loan status` lists active loans and their current repayment state.
-
-![Loan status in chat](screenshot:ultimatebankingsystem:30?width=995&height=268)
-
-Review terms before confirming. Eligibility, interest and repayment timing are controlled by server and bank policy.
-
-## Credit
-
-`/account credit` shows your credit score. Late or missed payments may affect future offers.
+For a revolving card bill use [credit card statements](wiki:cards). Bank staff can review [applications and the loan book](wiki:bank-finance).

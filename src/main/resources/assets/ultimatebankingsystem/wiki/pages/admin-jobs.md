@@ -1,21 +1,9 @@
-# Job NPC administration
+# Place a Job Market and buyers
 
-> Place role-specific NPCs and manage appearances.
+Run `/ubs admin job spawn market` where players should apply. Add a role's buyer using `/ubs admin job spawn buyer <job-id>`. Choose an offered role with Tab completion. For Courier, place the dispatcher and ensure players can reach the destination NPCs.
 
-## Spawn NPCs
+Test the setup with a primary account and a player on shift. Visit the buyer, preview one eligible good and confirm a sale. For Courier, accept and deliver a parcel.
 
-`/ubs admin job spawn market` places a Job Market NPC. `/ubs admin job spawn buyer <job-id>` places a role-specific buyer or Courier dispatcher; command suggestions list known roles.
-
-There are dedicated role commands too, such as `/ubs admin job spawn lumberjack` and `/ubs admin job spawn courier`. The UBS Jobs creative tab contains the job NPC items.
-
-## Appearance
-
-`/ubs admin job npc edit` opens the NPC appearance library. Select a role on the left, then apply a saved skin, look up a username or UUID, or add a PNG to the server's `ultimatebankingsystem/npc_skins` folder and refresh. Preview the full model before applying.
+Use `/ubs admin job npc edit` to preview a role's appearance and apply a saved skin. The server's **ultimatebankingsystem/npc_skins** directory supplies local PNGs to the appearance library.
 
 ![NPC appearance library with role and skin selection](screenshot:ultimatebankingsystem:67?width=2558&height=1438)
-
-Choose default or slim model for the selected role. Appearance is shared by NPCs of that role.
-
-## Reload
-
-`/ubs admin job reload` refreshes job definitions. Check the Job Market and buyer after changing content or installed mods.

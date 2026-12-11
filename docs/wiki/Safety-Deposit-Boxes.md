@@ -1,18 +1,21 @@
-# Safety Deposit Boxes
+# Set up premises and a working vault
 
-Safety-deposit service is a physical bank feature. A bank cannot lease boxes until its premises, vault, rows, and private viewing infrastructure are valid.
+## Make a vault ready
 
-## Required Setup
+1. In **Premises**, name and claim a premise. Set an outside exit and choose its access policy.
+2. In **Safe**, choose **Claim safe area** inside that premise. Install a complete vault door and a deposit row inside the area.
+3. Open the missing row step for the required module positions. Fill a row with compatible box modules. A cover alone cannot make the vault ready.
+4. Open the missing viewing-room step. Claim a room in the premise and set the customer, teller and tray positions and facing inside it. Recheck readiness.
 
-At least one vault must have all of the following:
+## Assign or inspect a box
 
-1. A claimed bank premise with a valid outside exit.
-2. A safe area nested inside that premise.
-3. A complete loaded `bank_vault_door` multiblock inside the safe area.
-4. At least one deposit-row block whose usable positions are fully populated with box modules.
-5. At least one ready private viewing room associated with the premise.
+Filter the deposit box wall by status or search by box number or player. Select a door to populate the action center. Choose **Assign this box**, search the player by name and select an account at this bank. Check the box number before confirming.
 
-Readiness is recalculated from current world state. A completed row stays recognized when its chunk unloads; UBS reloads and verifies that row on the next check. Removing a required door, row, or room suspends new/physical access but does not delete assignments, rent records, escrow, or customer contents. Restoring the requirement re-enables service.
+## Set rental policy
+
+Set prices by box size. Choose account holders or walk-ins separately from the per-player cap. Select one box, a custom cap, unlimited or rentals closed. Existing renters keep their boxes when the bank lowers the cap. Use Access logs, Alarms and Vault storage to investigate activity.
+
+![Safe shows the first unmet setup requirement and the action to claim a safe area.](images/vault-setup.png)
 
 ## Deposit Rows
 
@@ -28,7 +31,7 @@ The Safe app maps every loaded row and reports:
 
 ## Private Viewing Rooms
 
-The former teller path-walking flow has been replaced by isolated viewing rooms.
+Private rooms are attached to a bank premise.
 
 For each room, the owner claims bounds and captures three anchors:
 
@@ -54,7 +57,12 @@ Timeout, death, disconnect, dimension change, server stop, or recovery also runs
 
 The Bank Teller `Safe Box` tab shows available sizes and the bank's price per size. Sold-out sizes are disabled. A bank can price small, medium, large, and extra-large boxes independently.
 
-Customers can inspect current leases and request a room from the same tab. A box remains associated with its account and bank.
+Bank owners open **Safe → Deposit boxes → Customer rental policy** on the banking PC to set two rules independently.
+
+- **Who can rent** can require an account at this bank or admit walk-ins. A walk-in becomes a rental customer when they claim their first box. They pay any fee in exact cash and can pay recurring rent under **My boxes** when due.
+- **Boxes per player** can allow one box, a custom limit, unlimited boxes, or close new rentals. The limit counts all of a player's boxes at this bank across payment methods and accounts.
+
+Banks start with one box per player and require a local account. Changing either rule applies to future claims. Customers select a numbered box under **My boxes** to request private viewing, including when they already exceed a new cap. Each new box stores its own contents. Existing assignments keep their numbers and items.
 
 ## Safe Operations App
 

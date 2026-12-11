@@ -1,13 +1,7 @@
-# Bank and heist administration
+# Inspect banks and recover heist sessions
 
-> Approvals, premises and heist recovery.
+Use `/ubs admin` to browse the operator actions available to you. Review the affected bank and account ID before applying a moderation action. For day-to-day service issues, inspect the bank's standing in Compliance and its physical setup in Safe.
 
-## Bank oversight
+Use `/ubs admin bank premise` for premise administration. Read the bounds, exit and dependent assignments before considering a removal. Administrative removal can affect room access and assignments.
 
-Bank applications and premises are administered under `/ubs admin`. Player-bank creation and approval rules are set in common config. Use the Bank Owner PC for day-to-day owner policy and physical premise setup.
-
-## Heist controls
-
-`/ubs admin heist list` lists sessions. `/ubs admin heist inspect <sessionId>` shows details. `/ubs admin heist abort <sessionId>` ends an active session; `recover <sessionId>` resolves a stuck one.
-
-Cooldown clear commands are under `/ubs admin heist clearcooldown`. Use these only after checking the reason a target is unavailable.
+For a stuck in-game heist, list sessions with `/ubs admin heist list`, then use `/ubs admin heist inspect <sessionId>`. Select abort or recovery only after matching the session to the affected crew and premise.
