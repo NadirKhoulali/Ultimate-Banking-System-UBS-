@@ -19,6 +19,6 @@ Install the matching UBS JAR on the server and each client. Run /ubs account ope
 
 The native PC includes UBS Bank Manager, Shop Manager, Retail Webshop and Order Board. See the [server setup guide](docs/wiki/Server-Setup.md) for NPCs and demonstration data. For an existing world, follow the [upgrade and rollback instructions](docs/wiki/Migration-Guide.md).
 
-For addon development, start with the [Java integration tutorial](docs/wiki/Developer-Integration-Tutorial.md) or [register a PC app](docs/pc-app-api.md).
+For addon development, browse the [complete API reference](docs/wiki/API-Index.md), [run the example addon](docs/wiki/API-Examples.md) or [register a PC app](docs/pc-app-api.md).
 
 [Documentation index](docs/README.md) · [Hosted wiki](https://github.com/PixelForgeMods/Ultimate-Banking-System-UBS/wiki) · [Release notes](docs/release/RELEASE_NOTES_2.2.0.md) · [Changelog](CHANGELOG.md)

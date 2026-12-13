@@ -1,5 +1,7 @@
 # In-game PC apps
 
+[All PC signatures](wiki/API-Reference-Pc.md) · [Test addon](wiki/API-Examples.md) · [Desktop menu and HUD](wiki/API-Extensions.md)
+
 Register a client-side NeoForge app with `PcAppRegistrationEvent`. The ID is the app's permanent identity. Use your mod's namespace and keep the ID stable so installations and shortcuts survive upgrades.
 
 ```java

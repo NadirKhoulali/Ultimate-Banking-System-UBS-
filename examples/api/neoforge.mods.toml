@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="ubs_example"
+version="1.0.0"
+displayName="UBS Example Store"
+
+[[dependencies.ubs_example]]
+modId="ultimatebankingsystem"
+type="required"
+versionRange="[2.2.0,2.3.0)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.ubs_example]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+side="BOTH"

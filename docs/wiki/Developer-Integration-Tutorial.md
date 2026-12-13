@@ -1,6 +1,8 @@
 # Integrate a NeoForge mod with UBS
 
-Add UBS to a Java 21 development environment, discover its API and call it from the logical server thread. Use the [API reference](Developer-API.md) for complete request and result types.
+[Developer handbook](API-Index.md) · [Complete addon source](API-Example-Source.md) · [Failure handling](API-Contracts.md)
+
+Add UBS to a Java 21 development environment, discover its API and call it from the logical server thread. Use the [method reference](API-Index.md) for complete request and result types.
 
 ## 1. Identity
 
@@ -63,6 +65,8 @@ UltimateBankManagementApi banks = UltimateBankingApiProvider.banks();
 UltimateShopManagementApi shops = UltimateBankingApiProvider.shops();
 UltimateHeistApi heists = UltimateBankingApiProvider.heists();
 UltimateEconomyApi economy = UltimateBankingApiProvider.economy();
+UltimateOrganizationApi organizations = UltimateBankingApiProvider.organizations();
+UltimateJobApi jobs = UltimateBankingApiProvider.jobs();
 ```
 
 At server startup, `isAvailable()` can be false until the world and Central Bank data are ready.
@@ -84,7 +88,7 @@ if (!result.success()) {
 }
 ```
 
-Use unique, meaningful references for auditability and idempotency in your own system.
+The finance reference is an audit label. Calling transfer twice can charge twice. Persist an order ID and use the [replayable checkout example](API-Examples.md) when a request can be retried.
 
 ## 6. Ownership Checks
 
@@ -249,4 +253,4 @@ Persist and reuse `commandId`. A network timeout is not permission to generate a
 
 Use `snapshot(ApiEconomySnapshotRequest.reconciliation())` only from a trusted official adapter because it contains all accounts and grants. Player-scoped reads use `forPlayer(playerId)`. Never make a browser or remote caller an `OFFICIAL_SYSTEM` actor directly; that authority is for narrowly scoped, authenticated in-process workflows such as provisioning, freezing, approved adjustments, and escrow settlement.
 
-Full method and record reference: [Developer API](Developer-API.md).
+Browse the [complete method and record reference](API-Index.md).

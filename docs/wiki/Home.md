@@ -88,6 +88,9 @@ New to the server? [Open a checking account and make your first deposit](Player-
 
 ## Build an integration
 
+- [Developer handbook and method index](API-Index.md)
+- [Run the example addon](API-Examples.md)
+- [Upgrade an addon](API-Migration.md)
 - [Connect server integrations](Server-Integrations.md)
 - [Integrate a NeoForge mod with UBS](Developer-Integration-Tutorial.md)
 - [Java API reference](Developer-API.md)

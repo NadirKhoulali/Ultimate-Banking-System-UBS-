@@ -1,5 +1,7 @@
 # Java API reference
 
+[Complete member reference](API-Index.md) · [Working examples](API-Examples.md) · [Money and failure handling](API-Contracts.md) · [Upgrading](API-Migration.md)
+
 Target UBS 2.2.0 on Minecraft 1.21.1. Start with the [integration tutorial](Developer-Integration-Tutorial.md) for dependencies and a working call. Use the module for the domain you are changing, then inspect the returned result and operation ID.
 
 ## Entry Points
@@ -15,6 +17,7 @@ var heists = UltimateBankingApiProvider.heists();
 var economy = UltimateBankingApiProvider.economy();
 var organizations = UltimateBankingApiProvider.organizations();
 var jobs = UltimateBankingApiProvider.jobs();
+// organizationAccounts() is another name for organizations().
 ```
 
 `finance.getApiVersion()`, `economy.getApiVersion()`, and `organizations.getApiVersion()` return `2.2.0`.
@@ -24,7 +27,7 @@ var jobs = UltimateBankingApiProvider.jobs();
 - Read models are records whose collection fields use defensive immutable copies.
 - API methods return empty/failed results when UBS world data is unavailable; they do not expose mutable `Bank`, `CompoundTag`, or internal service objects.
 - Mutations must run on the logical Minecraft server thread.
-- Mutations reuse UBS authorization and validation. An addon does not bypass ownership, role, cooldown, capacity, setup, or heist rules.
+- Authenticate and authorize callers before passing account IDs to the basic finance API. Management actions and actor-scoped commands additionally enforce their own permission and validation rules.
 - Operations that require an acting player may require that player to be online.
 - `getTargets()` performs live heist/world eligibility scans and therefore returns no targets when called off the server thread.
 - Monetary values use `BigDecimal`, dollars, or cents as stated by the method/record. Economy mutation amounts must be positive dollar values with no more than two decimal places. Snapshot amounts are normalized to two decimal places with half-even rounding for legacy data.
@@ -34,9 +37,9 @@ var jobs = UltimateBankingApiProvider.jobs();
 ## Result Types
 
 - `ApiResult`: simple finance result and resulting balance.
-- `ApiTransactionResult`: success/reason, transaction ID, source/destination IDs, amount, resulting balances, and reference.
+- `ApiTransactionResult`: success, reason, transaction ID, sender and receiver IDs, amount, one resulting balance and description. For a transfer, `balanceAfter()` is the sender’s balance.
 - `ApiManagementResult`: `success` plus a human-readable message for bank/shop/heist actions.
-- `ApiCashResult`: physical cash inventory operation result.
+- `ApiCashResult`: physical inventory outcome. The legacy total field uses dollars for bills and cents for coins.
 - `ApiItemResult`: issued paper instrument and reference ID.
 - `ApiNotificationResult` and `ApiAlertResult`: UI-delivery outcomes.
 - `ApiEconomyOperationResult`: durable authoritative receipt with status/code, stable operation ID, duplicate flag, economy revision, transaction IDs, affected accounts, and optional escrow state.
@@ -57,7 +60,7 @@ All calls belong on the logical server thread. The module owns validation, autho
 ### Reconciliation snapshots
 
 - `ApiEconomySnapshotRequest.forPlayer(playerId)` returns accounts visible to that player, their effective role/capabilities, retained statements for the preceding year, and escrow summaries.
-- `ApiEconomySnapshotRequest.reconciliation()` returns every account, access grant, retained transaction, and escrow for a trusted official adapter.
+- `ApiEconomySnapshotRequest.reconciliation()` requests all accounts, access grants and escrow summaries for a trusted official adapter. Its transaction request covers the last 366 days and is capped at 50,000 entries.
 - `revision` is monotonic for economy mutations. A projection that observes a gap must request reconciliation rather than inventing the missing state.
 - `PLAYER` principals represent human-owned accounts. `INSTITUTION` principals represent durable non-player owners such as `nation:<id>` and `escrow:<id>`.
 - An accessible institutional account is not part of a player's owned wealth. Use `principalType`, `principalId`, and `playerId`; do not infer ownership from the grants map.
@@ -390,7 +393,7 @@ Call validation immediately before an operation only as UX assistance; the opera
 - `getTransactionSnapshot`, `getAccountTransactions`, `getPlayerTransactions`
 - `setPrimaryAccount`
 
-Account transaction lists are bounded by the requested limit and by the server's retained history (`AccountTransactionLogLimit`, default `10,000`).
+The two finance history helpers default to 50 entries for a nonpositive limit and cap requests at 500. Account transaction lists are additionally bounded by the requested limit and by the server's retained history (`AccountTransactionLogLimit`, default `10,000`).
 
 ### Ownership and aggregate helpers
 
@@ -671,7 +674,7 @@ The canonical names deliberately follow the PlaceholderAPI expansion convention:
 
 ## Compatibility
 
-- Check `getApiVersion()` before using a surface introduced after your minimum version.
+- See the [version and feature matrix](API-Migration.md). Check `getApiVersion()` before using a surface introduced after your minimum version.
 - Declare UBS as a required or optional NeoForge dependency; never shade UBS into your jar.
 - Keep optional integration classes isolated until `ModList.get().isLoaded("ultimatebankingsystem")` is true.
 - Do not retain internal UBS objects or mutate NBT directly. Use IDs, snapshots, and API methods.
